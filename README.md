@@ -8,6 +8,20 @@ I build systems where software has to survive contact with real hardware and rea
 
 ---
 
+## Why I built this
+
+I did not start as a note-taker. For most of my studies I worked on paper — whatever I needed to remember went into a notebook, and whatever I needed to do stayed in my head. The change began with **Obsidian on my phone** and a keyboard app I rebuilt for myself: the stock Android dictation cost 79 baht, so I built my own and wired it to Google's free live-transcription API. From then on I could speak an idea into the daily note while walking, attach a photo of the whiteboard, and keep moving.
+
+But notes alone do not finish work. Real work needs a real computer: agents, builds, tests, and files live on the PC, not the phone. So the phone became the input surface and the PC became the workbench, joined by **Simple Brain** — my own sync layer. I chose to build it instead of paying for Obsidian Sync or stretching a shared 15 GB Google Drive that syncs on a roughly one-minute cycle. The result is a phone-first loop where a thought recorded in seconds is already on the machine that can act on it.
+
+The next piece was the planner. I hand the synced daily note to a strong reasoning model — Gemini, or the free government **AiPASS** endpoint — and ask it to turn the mess of the day into concrete tasks. That planner does not touch code. It writes the task, and my PC subscription (**OpenCode Go**, 10 USD/month) dispatches a builder model to do the work and return evidence. The bridge between them is **AI-Bridge Coordinator**: it filters secrets, keeps each task inside an isolated write scope, and only reports a task as done when a real run proves it.
+
+That split is deliberate. The expensive model is used only for the part that needs judgement — reading the problem and deciding what to do. The volume work goes to a cheap builder (DeepSeek-class), which is more than enough for code, file edits, and test runs. The whole stack costs about 10 USD a month, and the planner can be swapped whenever a better free or cheap model appears. Nothing is tied to one AI vendor: AiPASS was simply the planner I had at the time, not the product.
+
+I am not selling a workflow. I am documenting what I actually run every day: a phone for capture, a PC for execution, a strong model for planning, a cheap model for labour, and a real run as the only definition of done.
+
+---
+
 ## Flagship projects
 
 <table>
@@ -15,9 +29,9 @@ I build systems where software has to survive contact with real hardware and rea
 <td width="50%" valign="top">
 
 ### 🌉 AI-Bridge Coordinator
-A bridge between Obsidian notes and free government AI (AiPASS) that filters secrets, gates work behind human approval, and runs parallel builder tasks — with an approval/confirm demo recorded on a real tablet.
+A bridge between Obsidian notes and a planning model that turns them into verified work on a real PC — secret filtering, isolated write scopes, and a planner-to-builder handoff, with a demo recorded on a real tablet.
 
-**Stack:** Python (stdlib) · approval gate · isolated write scopes
+**Stack:** Python (stdlib) · planner/builder handoff · isolated write scopes
 
 [**Repository →**](https://github.com/Naovaf1/ai-bridge-coordinator)
 

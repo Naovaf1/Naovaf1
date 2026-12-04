@@ -6,6 +6,8 @@ I am an electrical engineer from **King Mongkut's University of Technology Thonb
 
 I build systems where software has to survive contact with real hardware and real work. If it cannot be verified from a real run, it is not done.
 
+I am a master's student in **Electrical Engineering (Control and Instrumentation Systems)** at KMUTT on the **Petchra Pra Jom Klao** scholarship, and I am passionate about **AI and automation** — specifically **AI optimization**: making a small budget do the work of a large one.
+
 ---
 
 ## Why I built this
@@ -19,6 +21,22 @@ The next piece was the planner. I hand the synced daily note to a strong reasoni
 That split is deliberate. The expensive model is used only for the part that needs judgement — reading the problem and deciding what to do. The volume work goes to a cheap builder (DeepSeek-class), which is more than enough for code, file edits, and test runs. The whole stack costs about 10 USD a month, and the planner can be swapped whenever a better free or cheap model appears. Nothing is tied to one AI vendor: AiPASS was simply the planner I had at the time, not the product.
 
 I am not selling a workflow. I am documenting what I actually run every day: a phone for capture, a PC for execution, a strong model for planning, a cheap model for labour, and a real run as the only definition of done.
+
+---
+
+## AI Optimization — a working stack on $10/month
+
+AI optimization, for me, is not prompt tricks. It is an end-to-end system tuned so that one person can run heavy, real software work every day on a **~10 USD/month** budget instead of the **~100 USD** packaged plans.
+
+The chain I actually run, end to end:
+
+1. **Voice capture — Dictate.** I rebuilt an Android dictation keyboard so I can speak an idea straight into Obsidian while walking — no manual typing, no lost thought.
+2. **Sync — Simple Brain.** Phone and PC stay in step through my own local-first sync layer, instead of a paid sync service or a shared 15 GB Drive that lags.
+3. **Planning on the cloud — AiPASS (swappable).** A strong reasoning model turns the day's notes into concrete, scoped tasks. The planner is not tied to one vendor: AiPASS is just the endpoint I had at the time, and Gemini or another model can take its place.
+4. **Execution — AI-Bridge → OpenCode Go.** The bridge filters secrets, gives each task an isolated write scope, and dispatches a builder (OpenCode Go routing to a DeepSeek-class model) to edit files and run real tests on the PC.
+5. **Verification — a real run.** A task is done only when real command output proves it, not when a model claims it.
+
+The economics are the point. The expensive model does the part that needs judgement; the cheap builder does the token-heavy labour. That split lets the daily volume reach on the order of **200 million tokens** of real builder work inside the same 10 USD/month envelope — load that packaged AI plans price at about 100 USD. Model choice is part of the optimization too: quotas are tracked per provider and the route switches when one runs dry, so nothing is locked to a single vendor and no budget is wasted on an idle model.
 
 ---
 

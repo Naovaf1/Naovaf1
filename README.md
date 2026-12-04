@@ -33,6 +33,18 @@ A sovereign, local-first second brain and AI workflow for Obsidian with Windows 
 
 </td>
 </tr>
+<tr>
+<td width="100%" valign="top">
+
+### 📱 Mobile-First Personal AI Ecosystem
+A blueprint of a phone-first automation stack: a Windows PC runs dozens of scheduled jobs (voice-keyboard input, Obsidian as single source of truth, SQLite hybrid search at ~0.08 s, three orchestrators dispatching to 4 parallel builders with automatic free-quota model switching, a complete Shopee shopping loop, and a portfolio loop that watches New York live and places broker orders for approved entries) while a single Android phone is the only screen — Telegram topics, Syncthing notes, and MacroDroid wake alarms.
+
+**Stack:** Obsidian · SQLite FTS5 · Python · Windows Task Scheduler · Telegram · Playwright
+
+[**Repository →**](https://github.com/Naovaf1/mobile-ai-life-blueprint)
+
+</td>
+</tr>
 </table>
 
 ---

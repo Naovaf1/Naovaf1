@@ -51,7 +51,7 @@ A bridge between Obsidian notes and a planning model that turns them into verifi
 
 **Stack:** Python (stdlib) · planner/builder handoff · isolated write scopes
 
-[**Repository →**](https://github.com/Naovaf1/ai-bridge-coordinator)
+[**Repository →**](https://github.com/Naovaf1/aipass-bridge-coordinator)
 
 </td>
 <td width="50%" valign="top">

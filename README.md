@@ -1,4 +1,4 @@
-# Naovaf Langwiseth
+# Naovaf Langwiset
 
 ### Electrical Engineer — Control & Instrumentation Systems · AI & Multi-Agent Automation
 

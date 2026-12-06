@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Naovaf Langwiset — Electrical Engineer, KMUTT. Control &amp; Instrumentation Systems, Multi-Agent AI. Workflow: phone control to AI-Bridge filter and orchestrators to a PC worker swarm to a verified run.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1c"/>
+      <stop offset="0.6" stop-color="#111f3d"/>
+      <stop offset="1" stop-color="#17325d"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04"><path d="M0 60H1280M0 120H1280M0 180H1280M0 240H1280M0 300H1280"/></g>
+
+  <!-- left: identity -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="60" y="52" width="292" height="30" rx="15" fill="none" stroke="url(#ac)" stroke-width="1.5"/>
+    <text x="78" y="72" font-size="14" font-weight="700" letter-spacing="1.5" fill="#7dd3fc">ELECTRICAL ENGINEER · KMUTT</text>
+    <text x="60" y="146" font-size="48" font-weight="700" fill="#ffffff">Naovaf Langwiset</text>
+    <rect x="62" y="160" width="130" height="5" rx="2.5" fill="url(#ac)"/>
+    <text x="60" y="202" font-size="20" fill="#e2e8f0">Control &amp; Instrumentation Systems (M.Eng.)</text>
+    <text x="60" y="230" font-size="18" fill="#94a3b8">Multi-Agent AI · Hardware-Grounded Automation</text>
+    <g>
+      <rect x="60" y="268" width="135" height="56" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="127.5" y="293" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">~$10/mo</text>
+      <text x="127.5" y="312" font-size="12" fill="#94a3b8" text-anchor="middle">Stack</text>
+      <rect x="207" y="268" width="135" height="56" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="274.5" y="293" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">~80 ms</text>
+      <text x="274.5" y="312" font-size="12" fill="#94a3b8" text-anchor="middle">RAG</text>
+      <rect x="354" y="268" width="135" height="56" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="421.5" y="293" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">6–8</text>
+      <text x="421.5" y="312" font-size="12" fill="#94a3b8" text-anchor="middle">Lanes</text>
+    </g>
+  </g>
+
+  <!-- right: architecture -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <!-- phone -->
+    <rect x="550" y="110" width="125" height="110" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <text x="612.5" y="150" font-size="14" font-weight="700" fill="#ffffff">Phone Control</text>
+    <text x="612.5" y="172" font-size="11.5" fill="#94a3b8">Voice Dictation</text>
+    <text x="612.5" y="189" font-size="11.5" fill="#94a3b8">Obsidian + Telegram</text>
+
+    <!-- bridge + orchestrators -->
+    <rect x="700" y="55" width="160" height="90" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+    <text x="780" y="92" font-size="14" font-weight="700" fill="#ffffff">AI-Bridge Filter</text>
+    <text x="780" y="114" font-size="11.5" fill="#94a3b8">Secret Scrub · Scope</text>
+    <rect x="700" y="185" width="160" height="90" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+    <text x="780" y="215" font-size="14" font-weight="700" fill="#ffffff">3 Orchestrators</text>
+    <text x="780" y="236" font-size="11.5" fill="#94a3b8">Cloud · Claude · Hermes</text>
+    <text x="780" y="253" font-size="11.5" fill="#94a3b8">Quota Router</text>
+
+    <!-- swarm -->
+    <rect x="885" y="40" width="345" height="240" rx="14" fill="#0f172a" fill-opacity="0.6" stroke="url(#ac)" stroke-width="2"/>
+    <text x="1057.5" y="68" font-size="15" font-weight="700" fill="#ffffff">PC Worker Swarm</text>
+    <text x="1057.5" y="86" font-size="12" fill="#7dd3fc">6–8 Parallel Lanes</text>
+    <g fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.2">
+      <rect x="900" y="100" width="150" height="56" rx="8"/>
+      <rect x="1065" y="100" width="150" height="56" rx="8"/>
+      <rect x="900" y="168" width="150" height="56" rx="8"/>
+      <rect x="1065" y="168" width="150" height="56" rx="8"/>
+    </g>
+    <g font-size="13" font-weight="600" fill="#e2e8f0">
+      <text x="975" y="133">Code &amp; Git</text>
+      <text x="1140" y="133">Browser CDP</text>
+      <text x="975" y="201">Portfolio &amp; RAG</text>
+      <text x="1140" y="201">Off-Peak Batch</text>
+    </g>
+    <text x="1057.5" y="256" font-size="11.5" fill="#94a3b8">Quota-aware free-model switching</text>
+
+    <!-- verified -->
+    <rect x="885" y="302" width="345" height="42" rx="12" fill="#064e3b" fill-opacity="0.55" stroke="#34d399" stroke-width="2"/>
+    <text x="1057.5" y="322" font-size="14" font-weight="700" fill="#ffffff">Verified Run</text>
+    <text x="1057.5" y="337" font-size="11" fill="#a7f3d0">pytest + selftest · Live Proof</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round" marker-end="url(#ah)">
+    <path d="M675 150 C690 150 690 100 698 100" marker-end="url(#ah)"/>
+    <path d="M675 180 C690 180 690 230 698 230" marker-end="url(#ah)"/>
+    <path d="M860 100 C872 100 872 130 883 130" marker-end="url(#ah)"/>
+    <path d="M860 230 C872 230 872 190 883 190" marker-end="url(#ah)"/>
+    <path d="M1057 280 V300" marker-end="url(#ah)"/>
+  </g>
+</svg>

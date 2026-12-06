@@ -9,9 +9,7 @@
       <stop offset="0" stop-color="#38bdf8"/>
       <stop offset="1" stop-color="#34d399"/>
     </linearGradient>
-    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M0 0L10 5L0 10z" fill="#38bdf8"/>
-    </marker>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" markerUnits="strokeWidth" orient="auto"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
   </defs>
   <rect width="1280" height="360" fill="url(#bg)"/>
   <g stroke="#ffffff" stroke-opacity="0.04"><path d="M0 60H1280M0 120H1280M0 180H1280M0 240H1280M0 300H1280"/></g>
@@ -79,11 +77,18 @@
   </g>
 
   <!-- arrows -->
-  <g stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round" marker-end="url(#ah)">
-    <path d="M675 150 C690 150 690 100 698 100" marker-end="url(#ah)"/>
-    <path d="M675 180 C690 180 690 230 698 230" marker-end="url(#ah)"/>
-    <path d="M860 100 C872 100 872 130 883 130" marker-end="url(#ah)"/>
-    <path d="M860 230 C872 230 872 190 883 190" marker-end="url(#ah)"/>
-    <path d="M1057 280 V300" marker-end="url(#ah)"/>
+  <g stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M675 150H677 Q681 150 681 146V104 Q681 100 685 100H696.5" marker-end="url(#ah)"/>
+    <path d="M675 180H677 Q681 180 681 184V226 Q681 230 685 230H696.5" marker-end="url(#ah)"/>
+    <path d="M860 100H862 Q866 100 866 104V126 Q866 130 870 130H881.5" marker-end="url(#ah)"/>
+    <path d="M860 230H862 Q866 230 866 226V194 Q866 190 870 190H881.5" marker-end="url(#ah)"/>
+    <path d="M1057.5 280V298.5" marker-end="url(#ah)"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="675" cy="150" r="3.5"/>
+    <circle cx="675" cy="180" r="3.5"/>
+    <circle cx="860" cy="100" r="3.5"/>
+    <circle cx="860" cy="230" r="3.5"/>
+    <circle cx="1057.5" cy="280" r="3.5"/>
   </g>
 </svg>

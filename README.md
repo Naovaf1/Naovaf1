@@ -2,9 +2,9 @@
 
 # Naovaf Langwiset
 
-### Electrical Engineer — Control & Instrumentation Systems · AI & Multi-Agent Automation
+### M.Eng. Student in Electrical Engineering (Control & Instrumentation) · AI & Multi-Agent Automation
 
-I am an electrical engineer from **King Mongkut's University of Technology Thonburi (KMUTT), Bang Mod**, a **Dual Scholar** — **Petchra Pra Jom Klao Scholar** for my **M.Eng. in Control and Instrumentation Systems** and **Petro Camp to Petroleum Champion Scholar (PTT–KMUTT)** for my **B.Eng. in Electrical Engineering (Power System, Power Electronics and Energy, Second Class Honours, GPAX 3.52)**. My foundation is the physical side of electrical engineering, built on with advanced AI and multi-agent automation.
+M.Eng. student in Electrical Engineering (Control & Instrumentation Systems, **Petchra Pra Jom Klao Scholar**) at **King Mongkut's University of Technology Thonburi (KMUTT), Bang Mod**, and **Petro Camp to Petroleum Champion Scholar (PTT–KMUTT)** — a **Dual Scholar** — holding a **B.Eng. in Electrical Engineering (Power System, Power Electronics and Energy, Second Class Honours, GPAX 3.52)**. My foundation is the physical side of electrical engineering, built on with advanced AI and multi-agent automation.
 
 I build systems where software has to survive contact with real hardware and real work. If it cannot be verified from a real run, it is not done.
 

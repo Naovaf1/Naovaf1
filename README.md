@@ -4,7 +4,7 @@
 
 ### Electrical Engineer — Control & Instrumentation Systems · AI & Multi-Agent Automation
 
-I am an electrical engineer from **King Mongkut's University of Technology Thonburi (KMUTT), Bang Mod**, with a **B.Eng. in Electrical Engineering (Power System, Power Electronics and Energy, Second Class Honours, GPAX 3.52)** and an **M.Eng. in Control and Instrumentation Systems (Petchra Pra Jom Klao Scholar)**. My foundation is the physical side of electrical engineering, built on with advanced AI and multi-agent automation.
+I am an electrical engineer from **King Mongkut's University of Technology Thonburi (KMUTT), Bang Mod**, a **Dual Scholar** — **Petchra Pra Jom Klao Scholar** for my **M.Eng. in Control and Instrumentation Systems** and **Petro Camp to Petroleum Champion Scholar (PTT–KMUTT)** for my **B.Eng. in Electrical Engineering (Power System, Power Electronics and Energy, Second Class Honours, GPAX 3.52)**. My foundation is the physical side of electrical engineering, built on with advanced AI and multi-agent automation.
 
 I build systems where software has to survive contact with real hardware and real work. If it cannot be verified from a real run, it is not done.
 
@@ -19,9 +19,9 @@ I am passionate about **AI and automation** — specifically **AI optimization**
 <td width="50%" valign="top">
 
 ### 🌉 AI-Bridge Coordinator
-A bridge between Obsidian notes and a planning model that turns them into verified work on a real PC — secret filtering, isolated write scopes, and a planner-to-builder handoff, with a demo recorded on a real tablet.
+A bridge between Obsidian notes and a planning model that turns them into verified work on a real PC — secret filtering, isolated write scopes, a planner-to-builder handoff, an Auto-Stream Tab Guard, and automatic Visual Proof, with a demo recorded on a real tablet.
 
-**Stack:** Python (stdlib) · planner/builder handoff · isolated write scopes
+**Stack:** Python (stdlib) · planner/builder handoff · isolated write scopes · Auto-Stream Tab Guard · Visual Proof · **95+ GitHub stars · 25+ forks**
 
 [**Repository →**](https://github.com/Naovaf1/aipass-bridge-coordinator)
 
@@ -41,7 +41,7 @@ A sovereign, local-first second brain and AI workflow for Obsidian with Windows 
 <td colspan="2" valign="top">
 
 ### 📱 Mobile-First Personal AI Ecosystem
-A blueprint of a phone-first automation stack: a Windows PC runs dozens of scheduled jobs (voice-keyboard input, Obsidian as single source of truth, SQLite hybrid search at ~0.08 s, three orchestrators dispatching to 6–8 parallel builder lanes with automatic free-quota model switching, a complete Shopee shopping loop, and a portfolio loop that watches New York live and places broker orders for approved entries) while a single Android phone is the only screen — Telegram topics, Syncthing notes, and MacroDroid wake alarms.
+A blueprint of a phone-first automation stack: a Windows PC runs dozens of scheduled jobs (voice-keyboard input, Obsidian as single source of truth, SQLite hybrid search at ~0.08 s, three orchestrators dispatching to up to 15 parallel builder lanes through an Auto-Stream Tab Guard, with automatic Visual Proof and automatic free-quota model switching, a complete Shopee shopping loop, and a portfolio loop that watches New York live and places broker orders for approved entries) while a single Android phone is the only screen — Telegram topics, Syncthing notes, and MacroDroid wake alarms.
 
 **Stack:** Obsidian · SQLite FTS5 · Python · Windows Task Scheduler · Telegram · Playwright
 

@@ -9,6 +9,10 @@
       <stop offset="0" stop-color="#38bdf8"/>
       <stop offset="1" stop-color="#34d399"/>
     </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
     <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" markerUnits="strokeWidth" orient="auto"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
   </defs>
   <rect width="1280" height="360" fill="url(#bg)"/>
@@ -23,15 +27,19 @@
     <text x="60" y="202" font-size="20" fill="#e2e8f0">Control &amp; Instrumentation Systems (M.Eng.)</text>
     <text x="60" y="230" font-size="18" fill="#94a3b8">Multi-Agent AI · Hardware-Grounded Automation</text>
     <g>
-      <rect x="60" y="268" width="135" height="56" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/>
-      <text x="127.5" y="293" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">~$10/mo</text>
-      <text x="127.5" y="312" font-size="12" fill="#94a3b8" text-anchor="middle">Stack</text>
-      <rect x="207" y="268" width="135" height="56" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/>
-      <text x="274.5" y="293" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">~80 ms</text>
-      <text x="274.5" y="312" font-size="12" fill="#94a3b8" text-anchor="middle">RAG</text>
-      <rect x="354" y="268" width="135" height="56" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/>
-      <text x="421.5" y="293" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">6–8</text>
-      <text x="421.5" y="312" font-size="12" fill="#94a3b8" text-anchor="middle">Lanes</text>
+      <rect x="60" y="242" width="352" height="24" rx="12" fill="#f59e0b" fill-opacity="0.14" stroke="url(#gold)" stroke-width="1.5"/>
+      <text x="236" y="258.5" font-size="12" font-weight="700" letter-spacing="0.8" fill="#fde68a" text-anchor="middle">Petchra Pra Jom Klao &amp; PTT Scholar · KMUTT</text>
+    </g>
+    <g>
+      <rect x="60" y="278" width="135" height="56" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="127.5" y="303" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">~$10/mo</text>
+      <text x="127.5" y="322" font-size="12" fill="#94a3b8" text-anchor="middle">Stack</text>
+      <rect x="207" y="278" width="135" height="56" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="274.5" y="303" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">~80 ms</text>
+      <text x="274.5" y="322" font-size="12" fill="#94a3b8" text-anchor="middle">RAG</text>
+      <rect x="354" y="278" width="135" height="56" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="421.5" y="303" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">15</text>
+      <text x="421.5" y="322" font-size="12" fill="#94a3b8" text-anchor="middle">Parallel Lanes</text>
     </g>
   </g>
 
@@ -55,7 +63,7 @@
     <!-- swarm -->
     <rect x="885" y="40" width="345" height="240" rx="14" fill="#0f172a" fill-opacity="0.6" stroke="url(#ac)" stroke-width="2"/>
     <text x="1057.5" y="68" font-size="15" font-weight="700" fill="#ffffff">PC Worker Swarm</text>
-    <text x="1057.5" y="86" font-size="12" fill="#7dd3fc">6–8 Parallel Lanes</text>
+    <text x="1057.5" y="86" font-size="12" fill="#7dd3fc">Up to 15 Parallel Lanes</text>
     <g fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.2">
       <rect x="900" y="100" width="150" height="56" rx="8"/>
       <rect x="1065" y="100" width="150" height="56" rx="8"/>

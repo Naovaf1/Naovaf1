@@ -4,7 +4,7 @@
 
 ### M.Eng. in Electrical Engineering (Control & Instrumentation) · AI & Multi-Agent Automation
 
-M.Eng. in Electrical Engineering (Control & Instrumentation, **Petchra Pra Jom Klao Scholar**) at **King Mongkut's University of Technology Thonburi (KMUTT), Bang Mod**, and **Petro Camp to Petroleum Champion Scholar (PTT–KMUTT)** — a **Dual Scholar** — holding a **B.Eng. in Electrical Engineering (Power System, Power Electronics and Energy, Second Class Honours, GPAX 3.52)**. My foundation is the physical side of electrical engineering, built on with advanced AI and multi-agent automation.
+M.Eng. in Electrical Engineering (Control & Instrumentation, **Petchra Pra Jom Klao Scholar**) at **King Mongkut's University of Technology Thonburi (KMUTT), Bang Mod** — a **two-time KMUTT scholarship recipient (M.Eng. & B.Eng.)** — holding a **B.Eng. in Electrical Engineering (Power System, Power Electronics and Energy, Second Class Honours, GPAX 3.52, Petro Camp to Petroleum Champion Scholar, PTT–KMUTT)**. My foundation is the physical side of electrical engineering, built on with advanced AI and multi-agent automation.
 
 I build systems where software has to survive contact with real hardware and real work. If it cannot be verified from a real run, it is not done.
 

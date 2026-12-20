@@ -1,10 +1,10 @@
-<p align="center"><img src="assets/banner.png" alt="Naovaf Langwiset — AI-Bridge &amp; Simple Brain · Control &amp; Instrumentation · Multi-Agent AI" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Naovaf Langwiset — AI-Bridge &amp; Simple Brain · Electrical Engineering (Control &amp; Instrumentation) · Multi-Agent AI" width="100%"></p>
 
 # Naovaf Langwiset
 
-### M.Eng. Student in Electrical Engineering (Control & Instrumentation) · AI & Multi-Agent Automation
+### M.Eng. in Electrical Engineering (Control & Instrumentation) · AI & Multi-Agent Automation
 
-M.Eng. student in Electrical Engineering (Control & Instrumentation Systems, **Petchra Pra Jom Klao Scholar**) at **King Mongkut's University of Technology Thonburi (KMUTT), Bang Mod**, and **Petro Camp to Petroleum Champion Scholar (PTT–KMUTT)** — a **Dual Scholar** — holding a **B.Eng. in Electrical Engineering (Power System, Power Electronics and Energy, Second Class Honours, GPAX 3.52)**. My foundation is the physical side of electrical engineering, built on with advanced AI and multi-agent automation.
+M.Eng. in Electrical Engineering (Control & Instrumentation, **Petchra Pra Jom Klao Scholar**) at **King Mongkut's University of Technology Thonburi (KMUTT), Bang Mod**, and **Petro Camp to Petroleum Champion Scholar (PTT–KMUTT)** — a **Dual Scholar** — holding a **B.Eng. in Electrical Engineering (Power System, Power Electronics and Energy, Second Class Honours, GPAX 3.52)**. My foundation is the physical side of electrical engineering, built on with advanced AI and multi-agent automation.
 
 I build systems where software has to survive contact with real hardware and real work. If it cannot be verified from a real run, it is not done.
 
@@ -67,7 +67,7 @@ I use the open-source **Dictate** Android voice keyboard daily. When live dictat
 
 ## Focus
 
-`Control & Instrumentation` · `AI & Multi-Agent Automation` · `Power Electronics & Energy` · `Embedded Systems` · `Instrumentation`
+`Electrical Engineering (Control & Instrumentation)` · `AI & Multi-Agent Automation` · `Power Electronics & Energy` · `Embedded Systems` · `Instrumentation`
 
 ---
 

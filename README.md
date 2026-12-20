@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Naovaf Langwiset — AI-Bridge &amp; Simple Brain · Control &amp; Instrumentation · Multi-Agent AI" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Naovaf Langwiset — AI-Bridge &amp; Simple Brain · Control &amp; Instrumentation · Multi-Agent AI" width="100%"></p>
 
 # Naovaf Langwiset
 
